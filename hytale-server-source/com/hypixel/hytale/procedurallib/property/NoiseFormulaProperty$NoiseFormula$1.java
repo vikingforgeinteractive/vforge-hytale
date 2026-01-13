@@ -1,0 +1,63 @@
+/*    */ package com.hypixel.hytale.procedurallib.property;
+/*    */ 
+/*    */ import javax.annotation.Nonnull;
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ 
+/*    */ class null
+/*    */   implements NoiseFormulaProperty.NoiseFormula.Formula
+/*    */ {
+/*    */   public double eval(double noise) {
+/* 49 */     return noise;
+/*    */   }
+/*    */ 
+/*    */   
+/*    */   @Nonnull
+/*    */   public String toString() {
+/* 55 */     return "NormalFormula{}";
+/*    */   }
+/*    */ }
+
+
+/* Location:              C:\Users\BTM\Downloads\hytale-downloader\2026.01.13-dcad8778f\Server\HytaleServer.jar!\com\hypixel\hytale\procedurallib\property\NoiseFormulaProperty$NoiseFormula$1.class
+ * Java compiler version: 21 (65.0)
+ * JD-Core Version:       1.1.3
+ */

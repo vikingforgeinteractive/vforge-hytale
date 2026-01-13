@@ -1,0 +1,31 @@
+/*    */ package com.hypixel.hytale.builtin.hytalegenerator.assets.density;
+/*    */ 
+/*    */ import com.hypixel.hytale.builtin.hytalegenerator.density.Density;
+/*    */ import com.hypixel.hytale.builtin.hytalegenerator.density.nodes.ConstantValueDensity;
+/*    */ import com.hypixel.hytale.builtin.hytalegenerator.density.nodes.MinDensity;
+/*    */ import com.hypixel.hytale.codec.builder.BuilderCodec;
+/*    */ import java.util.function.Supplier;
+/*    */ import javax.annotation.Nonnull;
+/*    */ 
+/*    */ public class MinDensityAsset
+/*    */   extends DensityAsset {
+/* 12 */   public static final BuilderCodec<MinDensityAsset> CODEC = BuilderCodec.builder(MinDensityAsset.class, MinDensityAsset::new, DensityAsset.ABSTRACT_CODEC)
+/* 13 */     .build();
+/*    */   
+/*    */   @Nonnull
+/*    */   public Density build(@Nonnull DensityAsset.Argument argument) {
+/* 17 */     if (isSkipped()) return (Density)new ConstantValueDensity(0.0D); 
+/* 18 */     return (Density)new MinDensity(buildInputs(argument, true));
+/*    */   }
+/*    */ 
+/*    */   
+/*    */   public void cleanUp() {
+/* 23 */     cleanUpInputs();
+/*    */   }
+/*    */ }
+
+
+/* Location:              C:\Users\BTM\Downloads\hytale-downloader\2026.01.13-dcad8778f\Server\HytaleServer.jar!\com\hypixel\hytale\builtin\hytalegenerator\assets\density\MinDensityAsset.class
+ * Java compiler version: 21 (65.0)
+ * JD-Core Version:       1.1.3
+ */
